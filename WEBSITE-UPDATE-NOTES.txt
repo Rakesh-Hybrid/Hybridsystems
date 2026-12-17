@@ -1,0 +1,23 @@
+HYBRID SYSTEMS & SERVICES — WEBSITE UPDATE
+
+This package contains the updated single-page website and original logo asset.
+
+Updates
+- Refined hero headline and professional business-focused copy.
+- Improved product, service, about, approach, value proposition and contact messaging.
+- Added a four-question FAQ section to answer common enquiry questions.
+- Refined responsive navigation, typography, spacing, cards, buttons and visual hierarchy.
+- Added subtle hero atmosphere, image hover motion, floating information cards, scroll reveals and scroll progress indicator.
+- Added reduced-motion support for visitors who prefer less animation.
+- Added canonical URL, robots directives, Open Graph/Twitter metadata and Organization structured data.
+- Added robots.txt and sitemap.xml.
+- Preserved the supplied Hybrid Systems & Services logo and existing contact details.
+
+Before publishing
+- Confirm that https://thehybridss.com/ is the final production domain and that DNS/SSL are configured.
+- Verify email and phone details, service scope, business address and operating locations.
+- Add real project photographs, client-approved testimonials and verified brand/partner logos if available.
+- Submit sitemap.xml in Google Search Console after deployment.
+- Test the deployed page on current iOS/Android and desktop browsers; local source validation is not a substitute for live-device testing.
+
+No unverified client counts, certifications, SLAs, locations or partner claims have been added.
